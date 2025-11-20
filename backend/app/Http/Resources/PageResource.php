@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Http\Resources;
+
+use Illuminate\Http\Resources\Json\JsonResource;
+
+class PageResource extends JsonResource
+{
+    public function toArray($request)
+    {
+        return [
+            'id'              => $this->id,
+            'title'           => $this->title,
+            'slug'            => $this->slug,
+            'content'         => $this->content,
+            'is_published'    => $this->is_published,
+            'published_at'    => $this->published_at,
+            'meta_title'      => $this->meta_title,
+            'meta_description'=> $this->meta_description,
+            'meta_image'      => $this->meta_image,
+            'created_at'      => $this->created_at,
+            'updated_at'      => $this->updated_at,
+        ];
+    }
+}
