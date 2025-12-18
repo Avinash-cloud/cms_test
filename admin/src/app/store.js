@@ -7,6 +7,6 @@ export const store = configureStore({
   reducer: {
     auth: authReducer,
     posts: postsReducer,
-    pages: pagesReducer,   // <-- ADD THIS!!
+    pages: pagesReducer, 
   },
 });
